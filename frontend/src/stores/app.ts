@@ -13,6 +13,7 @@ import {
   type ReleaseInfo
 } from '@/api/admin/system'
 import { getPublicSettings as fetchPublicSettingsAPI } from '@/api/auth'
+import { DEFAULT_BRAND } from '@/config/brand'
 
 export const useAppStore = defineStore('app', () => {
   // ==================== State ====================
@@ -25,11 +26,11 @@ export const useAppStore = defineStore('app', () => {
   // Public settings cache state
   const publicSettingsLoaded = ref<boolean>(false)
   const publicSettingsLoading = ref<boolean>(false)
-  const siteName = ref<string>('Sub2API')
+  const siteName = ref<string>(DEFAULT_BRAND.name)
   const siteLogo = ref<string>('')
   const siteVersion = ref<string>('')
   const contactInfo = ref<string>('')
-  const apiBaseUrl = ref<string>('')
+  const apiBaseUrl = ref<string>(DEFAULT_BRAND.publicBaseUrl)
   const docUrl = ref<string>('')
   const cachedPublicSettings = ref<PublicSettings | null>(null)
 
@@ -292,11 +293,11 @@ export const useAppStore = defineStore('app', () => {
       window.__APP_CONFIG__ = { ...config }
     }
     cachedPublicSettings.value = config
-    siteName.value = config.site_name || 'Sub2API'
+    siteName.value = config.site_name || DEFAULT_BRAND.name
     siteLogo.value = config.site_logo || ''
     siteVersion.value = config.version || ''
     contactInfo.value = config.contact_info || ''
-    apiBaseUrl.value = config.api_base_url || ''
+    apiBaseUrl.value = config.api_base_url || DEFAULT_BRAND.publicBaseUrl
     docUrl.value = config.doc_url || ''
     publicSettingsLoaded.value = true
   }

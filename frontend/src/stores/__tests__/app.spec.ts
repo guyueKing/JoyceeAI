@@ -252,6 +252,13 @@ describe('useAppStore', () => {
   // --- 公开设置 ---
 
   describe('公开设置加载', () => {
+    it('使用 Joycee AI 作为新部署的品牌默认值', () => {
+      const store = useAppStore()
+
+      expect(store.siteName).toBe('Joycee AI')
+      expect(store.apiBaseUrl).toBe('https://joycee.xyz')
+    })
+
     it('从 window.__APP_CONFIG__ 初始化', () => {
       const windowAny = window as any
       windowAny.__APP_CONFIG__ = {
