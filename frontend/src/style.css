@@ -12,8 +12,11 @@
   }
 
   body {
-    @apply bg-gray-50 text-gray-900 dark:bg-dark-950 dark:text-gray-100;
+    @apply bg-slate-50 text-slate-950 dark:bg-dark-950 dark:text-slate-100;
     @apply min-h-screen;
+    background-image:
+      radial-gradient(circle at 15% -10%, rgba(124, 58, 237, 0.08), transparent 30%),
+      radial-gradient(circle at 90% 0%, rgba(79, 70, 229, 0.06), transparent 26%);
   }
 
   /* 自定义滚动条 - 仅针对 Firefox，避免 Chrome 取消 webkit 的全局定制 */
@@ -199,23 +202,23 @@
 
   /* ============ 玻璃效果 ============ */
   .glass {
-    @apply bg-white/80 backdrop-blur-xl dark:bg-dark-800/80;
+    @apply bg-white/85 backdrop-blur-xl dark:bg-dark-900/80;
   }
 
   .glass-card {
-    @apply bg-white/70 dark:bg-dark-800/70;
+    @apply bg-white/80 dark:bg-dark-900/80;
     @apply backdrop-blur-xl;
     @apply rounded-2xl;
-    @apply border border-white/20 dark:border-dark-700/50;
+    @apply border border-white/70 dark:border-dark-700/60;
     @apply shadow-glass;
     @apply transition-all duration-300;
   }
 
   /* ============ 卡片样式 ============ */
   .card {
-    @apply bg-white dark:bg-dark-800/50;
+    @apply bg-white dark:bg-dark-900/75;
     @apply rounded-2xl;
-    @apply border border-gray-100 dark:border-dark-700/50;
+    @apply border border-slate-200/70 dark:border-dark-700/60;
     @apply shadow-card;
     @apply transition-all duration-300;
   }
@@ -226,9 +229,9 @@
   }
 
   .card-glass {
-    @apply bg-white/70 dark:bg-dark-800/70;
+    @apply bg-white/80 dark:bg-dark-900/80;
     @apply backdrop-blur-xl;
-    @apply border border-white/20 dark:border-dark-700/50;
+    @apply border border-white/70 dark:border-dark-700/60;
     @apply shadow-glass;
   }
 
@@ -358,7 +361,7 @@
   /* ============ 下拉菜单 ============ */
   .dropdown {
     @apply absolute z-50;
-    @apply bg-white dark:bg-dark-800;
+    @apply bg-white/95 dark:bg-dark-900/95;
     @apply rounded-xl;
     @apply border border-gray-200 dark:border-dark-700;
     @apply shadow-lg;
@@ -384,7 +387,7 @@
   .modal-content {
     @apply w-full;
     @apply max-h-[95vh] sm:max-h-[90vh];
-    @apply bg-white dark:bg-dark-800;
+    @apply bg-white dark:bg-dark-900;
     @apply rounded-2xl shadow-2xl;
     @apply border border-gray-200 dark:border-dark-700;
     @apply flex flex-col;
@@ -477,7 +480,7 @@
   .dialog-container {
     @apply flex w-full flex-col;
     @apply max-h-[90vh];
-    @apply rounded-2xl bg-white dark:bg-dark-800;
+    @apply rounded-2xl bg-white dark:bg-dark-900;
     @apply shadow-xl;
   }
 
@@ -526,8 +529,9 @@
   /* ============ 侧边栏 ============ */
   .sidebar {
     @apply fixed inset-y-0 left-0 z-40;
-    @apply w-64 bg-white dark:bg-dark-900;
-    @apply border-r border-gray-200 dark:border-dark-800;
+    @apply w-64 bg-white/95 dark:bg-dark-950/95;
+    @apply border-r border-gray-200/80 dark:border-dark-800/80;
+    @apply backdrop-blur-xl;
     @apply flex flex-col;
     @apply transition-transform duration-300;
     transition-property: width, transform;
@@ -559,9 +563,10 @@
   }
 
   .sidebar-link-active {
-    @apply bg-primary-50 dark:bg-primary-900/20;
-    @apply text-primary-600 dark:text-primary-400;
-    @apply hover:bg-primary-100 dark:hover:bg-primary-900/30;
+    @apply bg-primary-50 dark:bg-primary-900/25;
+    @apply text-primary-700 dark:text-primary-300;
+    @apply ring-1 ring-primary-200/60 dark:ring-primary-700/30;
+    @apply hover:bg-primary-100 dark:hover:bg-primary-900/35;
   }
 
   .sidebar-section {
@@ -681,7 +686,7 @@
 
   .code-block {
     @apply font-mono text-sm;
-    @apply bg-gray-900 text-gray-100;
+    @apply bg-dark-950 text-gray-100;
     @apply overflow-x-auto rounded-xl p-4;
   }
 
@@ -742,7 +747,7 @@
 
   /* 玻璃效果 */
   .glass {
-    @apply bg-white/80 backdrop-blur-xl dark:bg-dark-800/80;
+    @apply bg-white/85 backdrop-blur-xl dark:bg-dark-900/80;
   }
 
   /* 隐藏滚动条 */
@@ -761,5 +766,16 @@
 
   .safe-bottom {
     padding-bottom: env(safe-area-inset-bottom);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
   }
 }
