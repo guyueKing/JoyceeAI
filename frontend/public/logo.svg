@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Joycee AI</title>
+  <desc id="desc">A violet intelligent sparkle on a midnight blue rounded square.</desc>
+  <defs>
+    <linearGradient id="tile" x1="76" y1="48" x2="436" y2="464" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#18243A"/>
+      <stop offset="1" stop-color="#08101D"/>
+    </linearGradient>
+    <linearGradient id="spark" x1="152" y1="112" x2="370" y2="408" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E9E3FF"/>
+      <stop offset="0.45" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#6D28D9"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(256 250) rotate(90) scale(190)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8B5CF6" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="90" y="68" width="332" height="360" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#5B21B6" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect x="24" y="24" width="464" height="464" rx="136" fill="url(#tile)"/>
+  <rect x="25" y="25" width="462" height="462" rx="135" fill="none" stroke="#33415B" stroke-width="2"/>
+  <circle cx="256" cy="250" r="190" fill="url(#glow)"/>
+  <path
+    d="M256 92C268 169 297 221 376 250C297 279 268 331 256 408C244 331 215 279 136 250C215 221 244 169 256 92Z"
+    fill="url(#spark)"
+    filter="url(#shadow)"
+  />
+  <circle cx="377" cy="130" r="21" fill="#C4B5FD"/>
+  <circle cx="130" cy="374" r="14" fill="#7C3AED"/>
+</svg>
