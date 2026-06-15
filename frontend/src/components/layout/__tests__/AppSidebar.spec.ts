@@ -29,4 +29,9 @@ describe('AppSidebar header styles', () => {
     expect(sidebarHeaderBlockMatch?.[0]).not.toContain('@apply overflow-hidden;')
     expect(sidebarBrandBlockMatch?.[0]).not.toContain('overflow: hidden;')
   })
+
+  it('uses the shared Joycee AI logo fallback', () => {
+    expect(componentSource).toContain("import { DEFAULT_BRAND } from '@/config/brand'")
+    expect(componentSource).toContain('DEFAULT_BRAND.logoUrl')
+  })
 })
