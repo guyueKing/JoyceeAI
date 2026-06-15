@@ -10,9 +10,11 @@ export default {
     login: 'Login',
     getStarted: 'Get Started',
     goToDashboard: 'Go to Dashboard',
+    eyebrow: 'Built for AI developers',
+    heroTitle: 'Leading models, one reliable gateway.',
     // User-focused value proposition
     heroSubtitle: 'One Key, All AI Models',
-    heroDescription: 'No need to manage multiple subscriptions. Access Claude, GPT, Gemini and more with a single API key',
+    heroDescription: 'Connect Claude, Codex, Gemini, and OpenAI-compatible clients through one clean API.',
     tags: {
       subscriptionToApi: 'Subscription to API',
       stickySession: 'Session Persistence',
@@ -46,12 +48,12 @@ export default {
       subtitle: 'Three simple steps to stress-free AI access'
     },
     features: {
-      unifiedGateway: 'One-Click Access',
-      unifiedGatewayDesc: 'Get a single API key to call all connected AI models. No separate applications needed.',
-      multiAccount: 'Always Reliable',
-      multiAccountDesc: 'Smart routing across multiple upstream accounts with automatic failover. Say goodbye to errors.',
-      balanceQuota: 'Pay What You Use',
-      balanceQuotaDesc: 'Usage-based billing with quota limits. Full visibility into team consumption.'
+      unifiedGateway: 'Unified model access',
+      unifiedGatewayDesc: 'Use one API key and a consistent request flow across leading AI model ecosystems.',
+      multiAccount: 'Stable intelligent routing',
+      multiAccountDesc: 'Let the platform handle upstream scheduling, session persistence, and failover for you.',
+      balanceQuota: 'Transparent usage',
+      balanceQuotaDesc: 'Track requests, tokens, cost, and quotas clearly across individual and team workflows.'
     },
     // Comparison section
     comparison: {
@@ -90,6 +92,7 @@ export default {
       }
     },
     providers: {
+      label: 'Compatible model ecosystems',
       title: 'Supported AI Models',
       description: 'One API, Multiple Choices',
       supported: 'Supported',
@@ -101,9 +104,14 @@ export default {
     },
     // CTA section
     cta: {
-      title: 'Ready to Get Started?',
-      description: 'Sign up now and get free trial credits to experience seamless AI access',
-      button: 'Sign Up Free'
+      title: 'Build more with less integration work.',
+      description: 'Create a Joycee AI account, issue an API key, and connect leading models to your tools and workflows.',
+      button: 'Create account'
+    },
+    quickstart: {
+      eyebrow: 'Quick start',
+      title: 'Ship your first request in minutes',
+      description: 'Use a familiar HTTP request shape. Replace the key and model name to connect Joycee AI to your existing tools.'
     },
     footer: {
       allRightsReserved: 'All rights reserved.'

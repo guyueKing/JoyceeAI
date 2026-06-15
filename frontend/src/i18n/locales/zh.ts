@@ -10,9 +10,11 @@ export default {
     login: '登录',
     getStarted: '立即开始',
     goToDashboard: '进入控制台',
+    eyebrow: '为 AI 开发者而生',
+    heroTitle: '模型触手可及，创造不受边界。',
     // 新增：面向用户的价值主张
     heroSubtitle: '一个密钥，畅用多个 AI 模型',
-    heroDescription: '无需管理多个订阅账号，一站式接入 Claude、GPT、Gemini 等主流 AI 服务',
+    heroDescription: '通过一个简洁可靠的 API，接入 Claude、Codex、Gemini 与 OpenAI 兼容客户端。',
     tags: {
       subscriptionToApi: '订阅转 API',
       stickySession: '会话保持',
@@ -46,12 +48,12 @@ export default {
       subtitle: '简单三步，开始省心使用 AI'
     },
     features: {
-      unifiedGateway: '一键接入',
-      unifiedGatewayDesc: '获取一个 API 密钥，即可调用所有已接入的 AI 模型，无需分别申请。',
-      multiAccount: '稳定可靠',
-      multiAccountDesc: '智能调度多个上游账号，自动切换和负载均衡，告别频繁报错。',
-      balanceQuota: '用多少付多少',
-      balanceQuotaDesc: '按实际使用量计费，支持设置配额上限，团队用量一目了然。'
+      unifiedGateway: '统一模型接入',
+      unifiedGatewayDesc: '使用一个 API 密钥和一致的调用方式，连接多个主流 AI 模型生态。',
+      multiAccount: '稳定智能路由',
+      multiAccountDesc: '由平台完成上游调度、会话保持和故障切换，让应用更专注于业务。',
+      balanceQuota: '透明用量管理',
+      balanceQuotaDesc: '请求、Token、成本与配额清晰可查，个人和团队都能掌握真实消耗。'
     },
     // 优势对比
     comparison: {
@@ -90,6 +92,7 @@ export default {
       }
     },
     providers: {
+      label: '兼容主流模型生态',
       title: '已支持的 AI 模型',
       description: '一个 API，多种选择',
       supported: '已支持',
@@ -101,9 +104,14 @@ export default {
     },
     // CTA 区块
     cta: {
-      title: '准备好开始了吗？',
-      description: '注册即可获得免费试用额度，体验一站式 AI 服务',
-      button: '免费注册'
+      title: '用更少的接入成本，构建更多可能。',
+      description: '创建 Joycee AI 账户，获取 API Key，并把领先模型接入你的工具与工作流。',
+      button: '创建账户'
+    },
+    quickstart: {
+      eyebrow: '快速接入',
+      title: '几分钟内发出第一个请求',
+      description: '接口遵循熟悉的 HTTP 调用方式。替换密钥和模型名称，即可将 Joycee AI 接入现有工具。'
     },
     footer: {
       allRightsReserved: '保留所有权利。'
