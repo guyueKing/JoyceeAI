@@ -1,4 +1,9 @@
-# Sub2API
+# Joycee AI
+
+Joycee AI is a branded AI gateway for `joycee.xyz`, built on the upstream
+[Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) project. It keeps the
+upstream API, deployment, and service compatibility while providing a unified
+Midnight Violet interface and Joycee AI defaults for a direct server rollout.
 
 <div align="center">
 
